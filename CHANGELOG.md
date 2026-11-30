@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.12.132](https://github.com/dachrisch/league.finance/compare/v0.12.131...v0.12.132) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency mysql2 to v3.26.0 ([#1036](https://github.com/dachrisch/league.finance/issues/1036)) ([40bec46](https://github.com/dachrisch/league.finance/commit/40bec46794ef08b815de2c0178c3c689910a80bb))
+* **deps:** update dependency nodemailer to v10.6.2 ([#1035](https://github.com/dachrisch/league.finance/issues/1035)) ([f6b951b](https://github.com/dachrisch/league.finance/commit/f6b951bea100e9bdbfdfec259db825bf4e8b8126))
+
 ## [0.12.131](https://github.com/dachrisch/league.finance/compare/v0.12.130...v0.12.131) (2026-11-30)
 
 
