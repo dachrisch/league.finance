@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.12.135](https://github.com/dachrisch/league.finance/compare/v0.12.134...v0.12.135) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update trpc monorepo to v11.35.2 ([#1043](https://github.com/dachrisch/league.finance/issues/1043)) ([3c2a804](https://github.com/dachrisch/league.finance/commit/3c2a80427acb3fa9b0a30a3e83eb564837cdb9cf))
+
 ## [0.12.134](https://github.com/dachrisch/league.finance/compare/v0.12.133...v0.12.134) (2026-11-30)
 
 
