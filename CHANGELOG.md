@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.12.139](https://github.com/dachrisch/league.finance/compare/v0.12.138...v0.12.139) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency ioredis to v6.1.1 ([#1053](https://github.com/dachrisch/league.finance/issues/1053)) ([7544a59](https://github.com/dachrisch/league.finance/commit/7544a59e6c60537e5909853bdd7dd868cdb47001))
+* **deps:** update dependency nodemailer to v10.6.3 ([#1054](https://github.com/dachrisch/league.finance/issues/1054)) ([dbdfa77](https://github.com/dachrisch/league.finance/commit/dbdfa771a5ad55678749cf0b8d76abfc470ec585))
+
 ## [0.12.138](https://github.com/dachrisch/league.finance/compare/v0.12.137...v0.12.138) (2026-12-02)
 
 
