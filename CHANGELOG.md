@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.12.140](https://github.com/dachrisch/league.finance/compare/v0.12.139...v0.12.140) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency mysql2 to v3.26.0 ([#1038](https://github.com/dachrisch/league.finance/issues/1038)) ([9ce6ebe](https://github.com/dachrisch/league.finance/commit/9ce6ebec878f016a2945e1d81381347e5098632c))
+
 ## [0.12.139](https://github.com/dachrisch/league.finance/compare/v0.12.138...v0.12.139) (2026-12-02)
 
 
