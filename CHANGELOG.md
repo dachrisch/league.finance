@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.12.136](https://github.com/dachrisch/league.finance/compare/v0.12.135...v0.12.136) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @playwright/test to v1.65.2 ([#1045](https://github.com/dachrisch/league.finance/issues/1045)) ([95fdfbe](https://github.com/dachrisch/league.finance/commit/95fdfbe968c7aa18e8b94e62fa12384273bdf67b))
+
 ## [0.12.135](https://github.com/dachrisch/league.finance/compare/v0.12.134...v0.12.135) (2026-12-01)
 
 
