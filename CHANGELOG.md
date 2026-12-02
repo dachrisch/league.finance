@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.12.137](https://github.com/dachrisch/league.finance/compare/v0.12.136...v0.12.137) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @testing-library/user-event to v14.6.14 ([#1047](https://github.com/dachrisch/league.finance/issues/1047)) ([7bfd3a9](https://github.com/dachrisch/league.finance/commit/7bfd3a90860ae0cffc121298f3f1d3007951d543))
+* **deps:** update dependency vite to v8.4.1 ([#1048](https://github.com/dachrisch/league.finance/issues/1048)) ([674d636](https://github.com/dachrisch/league.finance/commit/674d6363890a9463f88f6276e3050248dab62463))
+
 ## [0.12.136](https://github.com/dachrisch/league.finance/compare/v0.12.135...v0.12.136) (2026-12-02)
 
 
