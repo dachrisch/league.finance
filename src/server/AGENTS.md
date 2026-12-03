@@ -66,6 +66,11 @@ leaguesphere associations are exposed through `teams.associations`).
   `totalPrice = offerLinesTotal(lines)` (optional lines excluded, discounts negative).
   Offers without lines still price from `FinancialConfig`s. `generateLines` seeds lines from
   configs; `setLines` replaces them — both are draft-only.
+- **Partial acceptance splits an offer.** `finance.offers.split` requires a `sent` offer with no
+  invoice: the accepted lines stay (the offer becomes `accepted` and keeps its number/PDF) while
+  the rest moves into a new `sent` suboffer (`splitFromOfferId`, original `sentAt`, no number or
+  Drive document). Moved leagues' `FinancialConfig`s are cloned onto the suboffer and
+  tracked-league links to those leagues are re-pointed there.
 - **Two ways an invoice enters the app.** `finance.invoices.create` issues a *new* invoice:
   it generates the number (`YYYYMMDD-NN`, next after the day's highest suffix), dates it
   today and appends the header + position rows to the legacy Sheets ledger (`SheetsService`).

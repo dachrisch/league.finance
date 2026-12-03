@@ -26,6 +26,8 @@ export interface IOffer extends Document {
   validUntil?: Date;
   introNote?: string;
   closingNote?: string;
+  /** Set on a suboffer created by splitting a partially accepted offer. */
+  splitFromOfferId?: Types.ObjectId | null;
   createdAt: Date;
   updatedAt: Date;
 }
@@ -65,6 +67,7 @@ const OfferSchema = new Schema<IOffer>(
     validUntil: Date,
     introNote: String,
     closingNote: String,
+    splitFromOfferId: { type: Schema.Types.ObjectId, ref: 'Offer', default: null },
     sentAt: { type: Date },
     acceptedAt: { type: Date },
     driveMetadata: {
