@@ -7,11 +7,20 @@ import { UpdateFinancialConfigSchema } from '../../../../shared/schemas/financia
 import { Offer } from '../../models/Offer';
 import { FinancialConfig } from '../../models/FinancialConfig';
 import { Contact } from '../../models/Contact';
+import { Discount } from '../../models/Discount';
+import { Invoice } from '../../models/Invoice';
+import { TrackedLeague } from '../../models/TrackedLeague';
 import { getMysqlPool } from '../../db/mysql';
 import { supportsTransactions } from '../../db/mongo';
 import { extractContactInfo } from '../../../../shared/lib/extraction';
 import { computeConfigPrices } from '../../lib/configPricing';
-import { offerLinesTotal, linesFromConfigs, leaguePricesFromLines, validateOfferLines } from '../../../../shared/lib/offerLines';
+import {
+  offerLinesTotal,
+  linesFromConfigs,
+  leaguePricesFromLines,
+  validateOfferLines,
+  type OfferLine,
+} from '../../../../shared/lib/offerLines';
 import { generateOfferNumber } from '../../lib/offerNumbering';
 import { fetchLeaguesMap } from '../../lib/leagueNames';
 import { buildOfferPdfData } from '../../lib/offerPdfData';
@@ -32,6 +41,7 @@ const normalizeOffer = (doc: any) => {
     _id: obj._id?.toString(),
     associationId: normalizeId(obj.associationId),
     contactId: normalizeId(obj.contactId),
+    splitFromOfferId: normalizeId(obj.splitFromOfferId),
   };
 };
 
@@ -356,6 +366,197 @@ export const offersRouter = router({
 
       if (!offer) throw new TRPCError({ code: 'NOT_FOUND' });
       return normalizeOffer(offer);
+    }),
+
+  /**
+   * Partial acceptance: the ticked lines stay on this offer, which is marked accepted;
+   * the unticked lines move into a suboffer that keeps the original's `sentAt` but is not
+   * re-sent and gets no offer number / Drive document. The source keeps its number and PDF.
+   */
+  split: adminProcedure
+    .input(z.object({
+      id: z.string(),
+      acceptedLineIndexes: z.array(z.number().int().min(0)),
+    }))
+    .mutation(async ({ input }) => {
+      const offer = await Offer.findById(input.id);
+      if (!offer) throw new TRPCError({ code: 'NOT_FOUND' });
+
+      if (offer.status !== 'sent') {
+        throw new TRPCError({
+          code: 'BAD_REQUEST',
+          message: 'Only sent offers can be split for partial acceptance.',
+        });
+      }
+
+      if (await Invoice.exists({ offerId: offer._id })) {
+        throw new TRPCError({
+          code: 'BAD_REQUEST',
+          message: 'An offer that already has an invoice cannot be split.',
+        });
+      }
+
+      // Materialise the lines the user picked from: stored lines if the offer has any,
+      // otherwise the same config-derived lines `get` shows. `toObject()` turns the
+      // Mongoose subdocuments into plain objects (spreading a subdocument does not
+      // copy its schema fields).
+      const storedLines = ((offer.toObject() as any).lines ?? []) as OfferLine[];
+      let effectiveLines: OfferLine[];
+      if (storedLines.length) {
+        effectiveLines = storedLines.map((line) => ({ ...line }));
+      } else {
+        const configs = await FinancialConfig.find({ offerId: offer._id }).lean();
+        const leaguesMap = await fetchLeaguesMap(configs.map((c) => c.leagueId));
+        effectiveLines = linesFromConfigs(configs.map((c) => computeConfigPrices(c)), leaguesMap);
+      }
+
+      const indexes = input.acceptedLineIndexes;
+      if (indexes.length === 0) {
+        throw new TRPCError({ code: 'BAD_REQUEST', message: 'Select at least one accepted line.' });
+      }
+      if (new Set(indexes).size !== indexes.length) {
+        throw new TRPCError({ code: 'BAD_REQUEST', message: 'Each line can only be selected once.' });
+      }
+      if (indexes.some((index) => index >= effectiveLines.length)) {
+        throw new TRPCError({ code: 'BAD_REQUEST', message: 'Line selection is out of range.' });
+      }
+      if (indexes.length === effectiveLines.length) {
+        throw new TRPCError({
+          code: 'BAD_REQUEST',
+          message: 'At least one line must remain for the suboffer; use Mark as Accepted for a full acceptance.',
+        });
+      }
+
+      const acceptedSet = new Set(indexes);
+      const acceptedLines = effectiveLines.filter((_, index) => acceptedSet.has(index));
+      const remainingLines = effectiveLines.filter((_, index) => !acceptedSet.has(index));
+
+      for (const [side, lines] of [['accepted', acceptedLines], ['suboffer', remainingLines]] as const) {
+        const invalid = validateOfferLines(lines);
+        if (invalid) {
+          throw new TRPCError({
+            code: 'BAD_REQUEST',
+            message: `${side === 'accepted' ? 'Accepted' : 'Suboffer'} line ${invalid.index + 1}: ${invalid.message}`,
+          });
+        }
+      }
+
+      const leaguesOf = (lines: OfferLine[]) =>
+        [...new Set(lines.flatMap((line) => (line.leagueId == null ? [] : [line.leagueId])))];
+
+      const acceptedLineLeagues = leaguesOf(acceptedLines);
+      const movedLeagueIds = leaguesOf(remainingLines);
+      if (acceptedLineLeagues.some((id) => movedLeagueIds.includes(id))) {
+        throw new TRPCError({
+          code: 'BAD_REQUEST',
+          message: 'All lines of a league must stay on the same side of the split.',
+        });
+      }
+      if (acceptedLineLeagues.length === 0 || movedLeagueIds.length === 0) {
+        throw new TRPCError({
+          code: 'BAD_REQUEST',
+          message: 'Each side of the split must contain at least one league.',
+        });
+      }
+
+      const movedLeagueSet = new Set(movedLeagueIds);
+      const sourceLeagueIds = offer.leagueIds.filter((id) => !movedLeagueSet.has(id));
+      if (sourceLeagueIds.length === 0) {
+        throw new TRPCError({
+          code: 'BAD_REQUEST',
+          message: 'At least one league must remain on the accepted offer.',
+        });
+      }
+
+      const session = supportsTransactions() ? await Offer.startSession() : null;
+      if (session) await session.startTransaction();
+
+      try {
+        const [suboffer] = await Offer.create(
+          [{
+            status: 'sent',
+            associationId: offer.associationId,
+            seasonId: offer.seasonId,
+            leagueIds: movedLeagueIds,
+            contactId: offer.contactId,
+            lines: remainingLines,
+            // The remainder was part of the original letter, so it is already sent —
+            // but no new document is generated and nothing is re-sent.
+            sentAt: offer.sentAt ?? new Date(),
+            splitFromOfferId: offer._id,
+          }],
+          session ? { session } : {}
+        );
+
+        // Configs travel with their league: clone them onto the suboffer, move any
+        // invoice discounts pointing at them, then drop the originals.
+        const configQuery = FinancialConfig.find({
+          offerId: offer._id,
+          leagueId: { $in: movedLeagueIds },
+        });
+        if (session) configQuery.session(session);
+        const movedConfigs = await configQuery;
+
+        if (movedConfigs.length) {
+          const clones = await FinancialConfig.insertMany(
+            movedConfigs.map((config) => ({
+              leagueId: config.leagueId,
+              seasonId: config.seasonId,
+              costModel: config.costModel,
+              baseRateOverride: config.baseRateOverride,
+              customPrice: config.customPrice,
+              expectedTeamsCount: config.expectedTeamsCount,
+              expectedGamedaysCount: config.expectedGamedaysCount,
+              expectedTeamsPerGameday: config.expectedTeamsPerGameday,
+              offerId: suboffer._id,
+            })),
+            session ? { session } : {}
+          );
+          const newConfigIdByLeagueId = new Map(clones.map((config) => [config.leagueId, config._id]));
+
+          for (const oldConfig of movedConfigs) {
+            const newConfigId = newConfigIdByLeagueId.get(oldConfig.leagueId);
+            if (newConfigId) {
+              await Discount.updateMany(
+                { configId: oldConfig._id },
+                { configId: newConfigId },
+                session ? { session } : {}
+              );
+            }
+          }
+
+          await FinancialConfig.deleteMany(
+            { _id: { $in: movedConfigs.map((config) => config._id) } },
+            session ? { session } : {}
+          );
+        }
+
+        // Leads follow the leagues they were linked to, so the pipeline shows the
+        // accepted leagues on this offer and the open ones on the suboffer.
+        await TrackedLeague.updateMany(
+          { linkedOfferId: offer._id, leaguesphereLeagueId: { $in: movedLeagueIds } },
+          { linkedOfferId: suboffer._id },
+          session ? { session } : {}
+        );
+
+        offer.lines = acceptedLines;
+        offer.leagueIds = sourceLeagueIds;
+        offer.status = 'accepted';
+        offer.acceptedAt = new Date();
+        await offer.save(session ? { session } : {});
+
+        if (session) await session.commitTransaction();
+
+        return {
+          offer: normalizeOffer(offer),
+          suboffer: normalizeOffer(suboffer),
+        };
+      } catch (err) {
+        if (session) await session.abortTransaction();
+        throw err;
+      } finally {
+        if (session) await session.endSession();
+      }
     }),
 
   updateConfig: adminProcedure

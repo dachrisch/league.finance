@@ -4,6 +4,7 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { trpc } from '../lib/trpc';
 import { FileOfferDialog } from '../components/Offer/FileOfferDialog';
 import { OfferLinesEditor } from '../components/Offer/OfferLinesEditor';
+import { OfferSplitDialog } from '../components/Offer/OfferSplitDialog';
 import { useOfferLetterFields, toLetterUpdatePayload } from '../hooks/useOfferLetterFields';
 import { useOfferPdfPreview } from '../hooks/useOfferPdfPreview';
 import { shouldGenerateLines } from '../lib/offerGenerateLines';
@@ -52,6 +53,8 @@ export function OfferDetailPage() {
   const [editingPrice, setEditingPrice] = useState<number | null>(null);
   const [editingLeagueId, setEditingLeagueId] = useState<number | null>(null);
   const [showSendDialog, setShowSendDialog] = useState(false);
+  const [showSplitDialog, setShowSplitDialog] = useState(false);
+  const [splitSubofferId, setSplitSubofferId] = useState<string | null>(null);
 
   if (!id) {
     return <div className="container">Offer not found.</div>;
@@ -70,6 +73,14 @@ export function OfferDetailPage() {
   });
   const markRejected = trpc.finance.offers.markRejected.useMutation({
     onSuccess: () => refetch(),
+  });
+  const splitOffer = trpc.finance.offers.split.useMutation({
+    onSuccess: (result) => {
+      setShowSplitDialog(false);
+      setSplitSubofferId(result.suboffer._id);
+      refetch();
+    },
+    onError: (error) => alert(`Angebot konnte nicht geteilt werden: ${error.message}`),
   });
 
   const updateConfig = trpc.finance.offers.updateConfig.useMutation({
@@ -132,6 +143,15 @@ export function OfferDetailPage() {
             <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--spacing-md)' }}>
               <span style={{ fontSize: 'var(--font-size-md)', color: 'var(--text-muted)' }}>Season {seasonYear}</span>
               <div style={statusBadgeStyle(offer.status)}>{offer.status}</div>
+              {offer.splitFromOfferId && (
+                <button
+                  type="button"
+                  className="btn btn-ghost btn-sm"
+                  onClick={() => navigate(`/offers/${offer.splitFromOfferId}`)}
+                >
+                  ↩ Teilangebot
+                </button>
+              )}
             </div>
           </div>
           <div style={{ display: 'flex', gap: 'var(--spacing-sm)' }}>
@@ -153,6 +173,30 @@ export function OfferDetailPage() {
           </div>
         </div>
       </div>
+
+      {splitSubofferId && (
+        <div
+          className="card"
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            flexWrap: 'wrap',
+            gap: 'var(--spacing-md)',
+            padding: 'var(--spacing-md) var(--spacing-lg)',
+            marginBottom: 'var(--spacing-lg)',
+            background: '#ecfdf5',
+            borderColor: 'var(--success-color)',
+          }}
+        >
+          <span style={{ color: 'var(--success-color)', fontWeight: 'var(--font-weight-medium)' }}>
+            Teilangebot erstellt – die nicht angenommenen Zeilen werden dort weitergeführt.
+          </span>
+          <button className="btn btn-outline btn-sm" onClick={() => navigate(`/offers/${splitSubofferId}`)}>
+            Teilangebot öffnen
+          </button>
+        </div>
+      )}
 
       {/* Summary Section */}
       <div className="responsive-flex" style={{ marginBottom: 'var(--spacing-xl)' }}>
@@ -290,6 +334,14 @@ export function OfferDetailPage() {
               disabled={offer.status === 'sending'}
             >
               {offer.status === 'sending' ? '🚀 Filing…' : '🚀 File in Drive'}
+            </button>
+          )}
+          {offer.status === 'sent' && (data.effectiveLines?.length ?? 0) > 1 && (
+            <button
+              className="btn btn-outline"
+              onClick={() => setShowSplitDialog(true)}
+            >
+              Teilweise annehmen…
             </button>
           )}
           {offer.status === 'sent' && (
@@ -468,6 +520,15 @@ export function OfferDetailPage() {
             refetch();
           }}
           onError={(message) => console.error(message)}
+        />
+      )}
+
+      {showSplitDialog && (
+        <OfferSplitDialog
+          lines={data.effectiveLines ?? NO_LINES}
+          saving={splitOffer.isPending}
+          onClose={() => setShowSplitDialog(false)}
+          onConfirm={(acceptedLineIndexes) => splitOffer.mutate({ id, acceptedLineIndexes })}
         />
       )}
     </div>

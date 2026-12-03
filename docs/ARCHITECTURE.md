@@ -97,6 +97,8 @@ An `Offer` represents a priced bundle of leaguesphere leagues sent to a contact 
 
 The offer PDF (`OFFER_LAYOUT`, measured from `Angebot_20260319-2`) mirrors the legacy Google Docs letter. `previewPdf` renders it without changing status; `fileOfferInDrive` queues a job that generates the PDF, uploads it to Drive and marks the offer `sent` — status goes `draft` → `sending` while queued, `sending` → `sent` on success, and back to `draft` if the job fails.
 
+A **partially accepted** offer is split (`finance.offers.split`): the ticked lines stay on the offer, which keeps its number, dates and filed PDF and becomes `accepted`; its `lines`, `leagueIds` and `FinancialConfig` records are trimmed to those lines. The unticked lines move into a new `sent` **suboffer** (`splitFromOfferId`) that copies the original `sentAt` but is not re-sent and has no offer number or Drive document. Tracked leagues of the moved leagues are re-pointed at the suboffer, so the pipeline shows accepted and still-open parts separately.
+
 ## Spec and plan
 
 The design rationale (why `TrackedLeague` is separate from `Offer` rather
