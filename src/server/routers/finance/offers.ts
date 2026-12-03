@@ -120,8 +120,10 @@ export const offersRouter = router({
 
       if (!offer) throw new TRPCError({ code: 'NOT_FOUND' });
 
-      // Get all configs for this offer
-      const configs = await FinancialConfig.find({ offerId: input.id }).lean();
+      // Get all configs for this offer. Sort by _id so the config-derived line order
+      // is deterministic: the split dialog sends indexes into these very lines, and
+      // `split` rebuilds them with the same order.
+      const configs = await FinancialConfig.find({ offerId: input.id }).sort({ _id: 1 }).lean();
 
       // Fetch league data from MySQL to get league names
       const leaguesMap = await fetchLeaguesMap();
@@ -405,7 +407,9 @@ export const offersRouter = router({
       if (storedLines.length) {
         effectiveLines = storedLines.map((line) => ({ ...line }));
       } else {
-        const configs = await FinancialConfig.find({ offerId: offer._id }).lean();
+        // Same deterministic order as `get` so `acceptedLineIndexes` refers to the
+        // lines the client showed.
+        const configs = await FinancialConfig.find({ offerId: offer._id }).sort({ _id: 1 }).lean();
         const leaguesMap = await fetchLeaguesMap(configs.map((c) => c.leagueId));
         effectiveLines = linesFromConfigs(configs.map((c) => computeConfigPrices(c)), leaguesMap);
       }
@@ -603,7 +607,7 @@ export const offersRouter = router({
       if (offer.lines?.length && !input.overwrite) {
         throw new TRPCError({ code: 'CONFLICT', message: 'Offer already has price lines.' });
       }
-      const configs = await FinancialConfig.find({ offerId: offer._id }).lean();
+      const configs = await FinancialConfig.find({ offerId: offer._id }).sort({ _id: 1 }).lean();
       const leaguesMap = await fetchLeaguesMap(configs.map((c) => c.leagueId));
       offer.lines = linesFromConfigs(configs.map((c) => computeConfigPrices(c)), leaguesMap);
       await offer.save();

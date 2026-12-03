@@ -27,7 +27,7 @@ export async function buildOfferPdfData(offerId: string): Promise<PdfGenerationD
 
   let lines = offer.lines ?? [];
   if (!lines.length) {
-    const configs = await FinancialConfig.find({ offerId: offer._id }).lean();
+    const configs = await FinancialConfig.find({ offerId: offer._id }).sort({ _id: 1 }).lean();
     const leaguesMap = await fetchLeaguesMap(configs.map((c) => c.leagueId));
     lines = linesFromConfigs(configs.map((c) => computeConfigPrices(c)), leaguesMap);
   }
