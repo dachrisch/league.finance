@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.0](https://github.com/dachrisch/league.finance/compare/v0.12.140...v0.13.0) (2026-12-03)
+
+
+### Features
+
+* **offers:** split partially accepted offers into a suboffer ([#1062](https://github.com/dachrisch/league.finance/issues/1062)) ([a4e9523](https://github.com/dachrisch/league.finance/commit/a4e9523bf9eb65997a97979119a2ed8dedcde145))
+
+
+### Bug Fixes
+
+* **deps:** update dependency mongoose to v9.13.2 ([#1059](https://github.com/dachrisch/league.finance/issues/1059)) ([937036e](https://github.com/dachrisch/league.finance/commit/937036e23f6690041ed2265b6135833021394ba6))
+* **deps:** update dependency mysql2 to v3.26.1 ([#1060](https://github.com/dachrisch/league.finance/issues/1060)) ([313e1b9](https://github.com/dachrisch/league.finance/commit/313e1b927f7ce4556f2d55fa77d6a4fa77e794e3))
+* **deps:** update dependency nodemailer to v10.6.3 ([#1056](https://github.com/dachrisch/league.finance/issues/1056)) ([021ca3d](https://github.com/dachrisch/league.finance/commit/021ca3dbcc0fef435311eaa6c1ac8fdb79fec96a))
+* **deps:** update trpc monorepo to v11.36.1 ([#1063](https://github.com/dachrisch/league.finance/issues/1063)) ([02e4c42](https://github.com/dachrisch/league.finance/commit/02e4c4267529ebb3dcd3b986f845a66fe89c31a0))
+* **offers:** order config-derived lines deterministically ([#1064](https://github.com/dachrisch/league.finance/issues/1064)) ([8a9be5f](https://github.com/dachrisch/league.finance/commit/8a9be5fef430342c4f469e14314db492b2ad427a))
+
 ## [0.12.140](https://github.com/dachrisch/league.finance/compare/v0.12.139...v0.12.140) (2026-12-02)
 
 
