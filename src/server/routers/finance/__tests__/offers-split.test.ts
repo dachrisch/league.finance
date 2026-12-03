@@ -125,7 +125,14 @@ describe('offers split (partial acceptance)', () => {
       config(offer, 17),
     ]);
 
-    const res = await admin.split({ id: offer.id, acceptedLineIndexes: [0] });
+    // The dialog sends indexes into the lines `get` showed, so derive the index the
+    // same way the client does instead of assuming Mongo returns configs in
+    // insertion order.
+    const got = await admin.get({ id: offer.id });
+    const acceptedIndex = got.effectiveLines.findIndex((line) => line.leagueId === 16);
+    expect(acceptedIndex).toBeGreaterThanOrEqual(0);
+
+    const res = await admin.split({ id: offer.id, acceptedLineIndexes: [acceptedIndex] });
 
     expect(res.offer.lines).toEqual([
       { label: 'Oberliga Ost', detail: '18 Teams', amount: 900, kind: 'league', leagueId: 16 },
