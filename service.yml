@@ -1,0 +1,7 @@
+---
+# Deploy bundle for league.finance (pinned in cda/servyy-container).
+compose:
+  pull: missing
+env:
+  - {src: env/.env.j2, dest: leagues-finance.env}
+requires_networks: [proxy, leaguesphere_database, db_business_backend, shared_backend]
