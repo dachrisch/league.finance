@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.1](https://github.com/dachrisch/league.finance/compare/v0.13.0...v0.13.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @hookform/resolvers to v7.0.12 ([#1069](https://github.com/dachrisch/league.finance/issues/1069)) ([2399996](https://github.com/dachrisch/league.finance/commit/2399996525b908753165f3a5bf092f76f6bf9013))
+* **deps:** update dependency @tanstack/react-query to v5.108.5 ([#1070](https://github.com/dachrisch/league.finance/issues/1070)) ([c6e6ee2](https://github.com/dachrisch/league.finance/commit/c6e6ee2554a6b5f9aafe4ac948047f4d2d1968ca))
+* **deps:** update trpc monorepo to v11.36.2 ([#1065](https://github.com/dachrisch/league.finance/issues/1065)) ([e6e326a](https://github.com/dachrisch/league.finance/commit/e6e326afb473f003fd64fac5d28ca0542b2b366b))
+* **deps:** update trpc monorepo to v11.36.3 ([#1068](https://github.com/dachrisch/league.finance/issues/1068)) ([4d16fcb](https://github.com/dachrisch/league.finance/commit/4d16fcb89a4f49f9bd77cb153886194a5e90d87a))
+* **deps:** update trpc monorepo to v11.36.4 ([#1071](https://github.com/dachrisch/league.finance/issues/1071)) ([525ee88](https://github.com/dachrisch/league.finance/commit/525ee88e4157d214ff3956d95cc2285ae26b17be))
+
 ## [0.13.0](https://github.com/dachrisch/league.finance/compare/v0.12.140...v0.13.0) (2026-12-03)
 
 
