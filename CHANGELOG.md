@@ -2,6 +2,29 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.1](https://github.com/dachrisch/league.finance/compare/v0.13.0...v0.13.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** lock file maintenance ([#1078](https://github.com/dachrisch/league.finance/issues/1078)) ([ef8b807](https://github.com/dachrisch/league.finance/commit/ef8b8072cc7ce10dd1e7997381618025c5eb9139))
+* **deps:** update dependency @hookform/resolvers to v7.0.12 ([#1069](https://github.com/dachrisch/league.finance/issues/1069)) ([2399996](https://github.com/dachrisch/league.finance/commit/2399996525b908753165f3a5bf092f76f6bf9013))
+* **deps:** update dependency @tanstack/react-query to v5.108.5 ([#1070](https://github.com/dachrisch/league.finance/issues/1070)) ([c6e6ee2](https://github.com/dachrisch/league.finance/commit/c6e6ee2554a6b5f9aafe4ac948047f4d2d1968ca))
+* **deps:** update dependency @tanstack/react-query to v5.108.6 ([#1075](https://github.com/dachrisch/league.finance/issues/1075)) ([56dd8ea](https://github.com/dachrisch/league.finance/commit/56dd8eade623cb582c5e3ef091a6d51491545fc9))
+* **deps:** update dependency @tanstack/react-query to v5.108.7 ([#1083](https://github.com/dachrisch/league.finance/issues/1083)) ([5af4665](https://github.com/dachrisch/league.finance/commit/5af4665d44fa67cf2236450713d7cd17277de39c))
+* **deps:** update dependency @trpc/react-query to v11.36.6 ([#1079](https://github.com/dachrisch/league.finance/issues/1079)) ([9a23eae](https://github.com/dachrisch/league.finance/commit/9a23eaedb2cd928cf17dc314fe5dbd4788bb65f2))
+* **deps:** update dependency google-auth-library to v11.4.0 ([#1082](https://github.com/dachrisch/league.finance/issues/1082)) ([44d26f7](https://github.com/dachrisch/league.finance/commit/44d26f7e77c8054d230aa70f4c0ab22a12f7d686))
+* **deps:** update dependency nodemailer to v10.6.4 ([#1076](https://github.com/dachrisch/league.finance/issues/1076)) ([2ca4c18](https://github.com/dachrisch/league.finance/commit/2ca4c189b2c00280a3e849ac6b6f6cd2aede1049))
+* **deps:** update dependency oxlint to v1.97.0 ([#1081](https://github.com/dachrisch/league.finance/issues/1081)) ([453470d](https://github.com/dachrisch/league.finance/commit/453470d066b11faaf88150412774b4e483decfbd))
+* **deps:** update dependency react-hook-form to v7.93.0 ([#1074](https://github.com/dachrisch/league.finance/issues/1074)) ([68bc031](https://github.com/dachrisch/league.finance/commit/68bc031189366f6bb1a7e50aa0174c2556223594))
+* **deps:** update dependency vite to v8.4.2 ([#1084](https://github.com/dachrisch/league.finance/issues/1084)) ([849102e](https://github.com/dachrisch/league.finance/commit/849102e28c684d3164ea33787a2a737bd1a36238))
+* **deps:** update trpc monorepo to v11.36.2 ([#1065](https://github.com/dachrisch/league.finance/issues/1065)) ([e6e326a](https://github.com/dachrisch/league.finance/commit/e6e326afb473f003fd64fac5d28ca0542b2b366b))
+* **deps:** update trpc monorepo to v11.36.3 ([#1068](https://github.com/dachrisch/league.finance/issues/1068)) ([4d16fcb](https://github.com/dachrisch/league.finance/commit/4d16fcb89a4f49f9bd77cb153886194a5e90d87a))
+* **deps:** update trpc monorepo to v11.36.4 ([#1071](https://github.com/dachrisch/league.finance/issues/1071)) ([525ee88](https://github.com/dachrisch/league.finance/commit/525ee88e4157d214ff3956d95cc2285ae26b17be))
+* **deps:** update trpc monorepo to v11.36.5 ([#1073](https://github.com/dachrisch/league.finance/issues/1073)) ([3d0f9a8](https://github.com/dachrisch/league.finance/commit/3d0f9a8cb398d5a25257e2c4289b4fa9c5bfbf19))
+* **deps:** update trpc monorepo to v11.36.6 ([#1077](https://github.com/dachrisch/league.finance/issues/1077)) ([a850cbc](https://github.com/dachrisch/league.finance/commit/a850cbc2d32e80a6520378b53d587f0ca42e1797))
+* **deps:** update trpc monorepo to v11.36.7 ([#1080](https://github.com/dachrisch/league.finance/issues/1080)) ([765fff7](https://github.com/dachrisch/league.finance/commit/765fff72bd1db14ff8744c24f5fb38ce2e70468a))
+
 ## [0.13.0](https://github.com/dachrisch/league.finance/compare/v0.12.140...v0.13.0) (2026-12-03)
 
 
