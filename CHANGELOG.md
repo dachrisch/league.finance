@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.2](https://github.com/dachrisch/league.finance/compare/v0.13.1...v0.13.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update dependency googleapis to v191 ([#1066](https://github.com/dachrisch/league.finance/issues/1066)) ([703c0f6](https://github.com/dachrisch/league.finance/commit/703c0f6d7c34a32c2e950584e196131bcb29ae27))
+* **deps:** update dependency mongodb-memory-server to v11.5.0 ([#1089](https://github.com/dachrisch/league.finance/issues/1089)) ([7132412](https://github.com/dachrisch/league.finance/commit/71324121058c4c90239efff004a3ecd6c0b9483c))
+* **deps:** update dependency mongoose to v9.13.3 ([#1086](https://github.com/dachrisch/league.finance/issues/1086)) ([8c04b8f](https://github.com/dachrisch/league.finance/commit/8c04b8f08da5f4d5ba71ca0b340303d876164003))
+* **deps:** update dependency nodemailer to v10.6.5 ([#1087](https://github.com/dachrisch/league.finance/issues/1087)) ([09abc10](https://github.com/dachrisch/league.finance/commit/09abc10be42bab6abb58abc1d2b53c9776383270))
+* **deps:** update trpc monorepo to v11.36.8 ([#1088](https://github.com/dachrisch/league.finance/issues/1088)) ([922c4ae](https://github.com/dachrisch/league.finance/commit/922c4aecfc2bf39b45004f3af07563487bf293ee))
+
 ## [0.13.1](https://github.com/dachrisch/league.finance/compare/v0.13.0...v0.13.1) (2026-12-08)
 
 
