@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.3](https://github.com/dachrisch/league.finance/compare/v0.13.2...v0.13.3) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency mongodb-memory-server to v12 ([#1094](https://github.com/dachrisch/league.finance/issues/1094)) ([3cd0797](https://github.com/dachrisch/league.finance/commit/3cd0797e0704a4b36045e7014b216409b8405275))
+* **deps:** update dependency mysql2 to v3.26.2 ([#1090](https://github.com/dachrisch/league.finance/issues/1090)) ([e28cc4d](https://github.com/dachrisch/league.finance/commit/e28cc4d32e96dcc80f4b88b008b18d9d0ec2382d))
+* **deps:** update dependency mysql2 to v3.26.3 ([#1093](https://github.com/dachrisch/league.finance/issues/1093)) ([45ab35c](https://github.com/dachrisch/league.finance/commit/45ab35caf80ab30050cd383b966faaedf5b1b32f))
+
 ## [0.13.2](https://github.com/dachrisch/league.finance/compare/v0.13.1...v0.13.2) (2026-12-08)
 
 
