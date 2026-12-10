@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.5](https://github.com/dachrisch/league.finance/compare/v0.13.4...v0.13.5) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** resolve open Dependabot alerts for mongodb and uuid ([#1101](https://github.com/dachrisch/league.finance/issues/1101)) ([50a9c48](https://github.com/dachrisch/league.finance/commit/50a9c48b3751a08d4337a4f1a329cc4d5363b6c1))
+* **deps:** update dependency @hookform/resolvers to v7.0.13 ([#1098](https://github.com/dachrisch/league.finance/issues/1098)) ([f590b32](https://github.com/dachrisch/league.finance/commit/f590b324eb7b83f39d50fbfd1b0d57125b47756a))
+* **deps:** update dependency mongoose to v9.13.4 ([#1099](https://github.com/dachrisch/league.finance/issues/1099)) ([e8fd37d](https://github.com/dachrisch/league.finance/commit/e8fd37d70d830a0e80966ea30964d8c5569840c9))
+* **deps:** update dependency nodemailer to v10.6.6 ([#1102](https://github.com/dachrisch/league.finance/issues/1102)) ([c8befc2](https://github.com/dachrisch/league.finance/commit/c8befc2536e3a0455ab486c5ba3111dce226a097))
+* **deps:** update trpc monorepo to v11.36.9 ([#1103](https://github.com/dachrisch/league.finance/issues/1103)) ([02fe8a1](https://github.com/dachrisch/league.finance/commit/02fe8a118dd8faa9dadf473f72ae8bf745b1823e))
+
 ## [0.13.4](https://github.com/dachrisch/league.finance/compare/v0.13.3...v0.13.4) (2026-12-09)
 
 
