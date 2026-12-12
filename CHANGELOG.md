@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.7](https://github.com/dachrisch/league.finance/compare/v0.13.6...v0.13.7) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency tsx to v4.23.16 ([#1117](https://github.com/dachrisch/league.finance/issues/1117)) ([7209b58](https://github.com/dachrisch/league.finance/commit/7209b587f1921bded6adf31762b70c4952d2da21))
+
 ## [0.13.6](https://github.com/dachrisch/league.finance/compare/v0.13.5...v0.13.6) (2026-12-12)
 
 
