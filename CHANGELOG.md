@@ -2,6 +2,23 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.6](https://github.com/dachrisch/league.finance/compare/v0.13.5...v0.13.6) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @hookform/resolvers to v7.0.14 ([#1114](https://github.com/dachrisch/league.finance/issues/1114)) ([842bbd1](https://github.com/dachrisch/league.finance/commit/842bbd198ff1462819b73d7bfae5fbefe7f1f5c7))
+* **deps:** update dependency @hookform/resolvers to v7.0.15 ([#1115](https://github.com/dachrisch/league.finance/issues/1115)) ([eeaf6a1](https://github.com/dachrisch/league.finance/commit/eeaf6a14d5812a935bcd2ea3beb39bcffe6a41e8))
+* **deps:** update dependency @playwright/test to v1.66.0 ([#1110](https://github.com/dachrisch/league.finance/issues/1110)) ([ae8da47](https://github.com/dachrisch/league.finance/commit/ae8da47d5a87621b3dd96d8579777106d835699d))
+* **deps:** update dependency @testing-library/user-event to v14.6.15 ([#1107](https://github.com/dachrisch/league.finance/issues/1107)) ([df0685b](https://github.com/dachrisch/league.finance/commit/df0685bd86c9dbd0a0ef8ed1f797cb3643eb0874))
+* **deps:** update dependency express-rate-limit to v8.7.6 ([#1108](https://github.com/dachrisch/league.finance/issues/1108)) ([19798a5](https://github.com/dachrisch/league.finance/commit/19798a5bfd149c83df1bd078b72cc0af8b9e039e))
+* **deps:** update dependency jsdom to v31.2.0 ([#1111](https://github.com/dachrisch/league.finance/issues/1111)) ([e78bf47](https://github.com/dachrisch/league.finance/commit/e78bf47ff7344355a1ac7ccde5b1b87963ffc590))
+* **deps:** update dependency mysql2 to v3.26.5 ([#1104](https://github.com/dachrisch/league.finance/issues/1104)) ([6a07a83](https://github.com/dachrisch/league.finance/commit/6a07a8350d28f015ffba3b1cfb6d75bf4657b767))
+* **deps:** update dependency mysql2 to v3.26.6 ([#1109](https://github.com/dachrisch/league.finance/issues/1109)) ([9aa8be1](https://github.com/dachrisch/league.finance/commit/9aa8be1cf75c13c8e06a0bd9099583e4a683b8c8))
+* **deps:** update trpc monorepo to v11.36.12 ([#1112](https://github.com/dachrisch/league.finance/issues/1112)) ([6a2d554](https://github.com/dachrisch/league.finance/commit/6a2d554cad6c765744644c8642dff6ce3cd2f34c))
+* **deps:** update trpc monorepo to v11.36.13 ([#1113](https://github.com/dachrisch/league.finance/issues/1113)) ([f94a3c6](https://github.com/dachrisch/league.finance/commit/f94a3c65ad50248e227eff3d8fdcf176fe8c0f16))
+* **deps:** update trpc monorepo to v11.36.14 ([#1116](https://github.com/dachrisch/league.finance/issues/1116)) ([d340026](https://github.com/dachrisch/league.finance/commit/d340026a41e4b15bdafbb6f9471e6d9a9862b455))
+
 ## [0.13.5](https://github.com/dachrisch/league.finance/compare/v0.13.4...v0.13.5) (2026-12-10)
 
 
