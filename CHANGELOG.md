@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.8](https://github.com/dachrisch/league.finance/compare/v0.13.7...v0.13.8) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** update dependency jsdom to v31.3.0 ([#1119](https://github.com/dachrisch/league.finance/issues/1119)) ([f7cb1dc](https://github.com/dachrisch/league.finance/commit/f7cb1dc67215f1bbba3baff6ce1b1d6a254fcf00))
+
 ## [0.13.7](https://github.com/dachrisch/league.finance/compare/v0.13.6...v0.13.7) (2026-12-12)
 
 
