@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.11](https://github.com/dachrisch/league.finance/compare/v0.13.10...v0.13.11) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @trpc/react-query to v11.36.14 ([#1126](https://github.com/dachrisch/league.finance/issues/1126)) ([f9c804a](https://github.com/dachrisch/league.finance/commit/f9c804ab5e5d7086d207e4e2fbf60b28f9cace1d))
+
 ## [0.13.10](https://github.com/dachrisch/league.finance/compare/v0.13.9...v0.13.10) (2026-12-14)
 
 
