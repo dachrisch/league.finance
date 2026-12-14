@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.10](https://github.com/dachrisch/league.finance/compare/v0.13.9...v0.13.10) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update dependency nodemailer to v10.6.7 ([#1123](https://github.com/dachrisch/league.finance/issues/1123)) ([09a187f](https://github.com/dachrisch/league.finance/commit/09a187f760eaf7cb434974cd1e91e22a3a7d4dc1))
+* **deps:** update trpc monorepo to v11.36.15 ([#1124](https://github.com/dachrisch/league.finance/issues/1124)) ([2a5f193](https://github.com/dachrisch/league.finance/commit/2a5f193e3c468baf6626891529c4d5d9e686cc73))
+
 ## [0.13.9](https://github.com/dachrisch/league.finance/compare/v0.13.8...v0.13.9) (2026-12-13)
 
 
