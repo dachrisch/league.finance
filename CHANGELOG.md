@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.15](https://github.com/dachrisch/league.finance/compare/v0.13.14...v0.13.15) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update dependency ioredis to v6.2.0 ([#1138](https://github.com/dachrisch/league.finance/issues/1138)) ([c923554](https://github.com/dachrisch/league.finance/commit/c9235544ad8de4641212544491669a1a49b221c8))
+* **deps:** update dependency vite to v8.4.4 ([#1137](https://github.com/dachrisch/league.finance/issues/1137)) ([6eb6abb](https://github.com/dachrisch/league.finance/commit/6eb6abbb0f7eded7b7e141b83eb79e0e613fb26f))
+
 ## [0.13.14](https://github.com/dachrisch/league.finance/compare/v0.13.13...v0.13.14) (2026-12-15)
 
 
