@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.18](https://github.com/dachrisch/league.finance/compare/v0.13.17...v0.13.18) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update dependency oxlint to v1.98.0 ([#1147](https://github.com/dachrisch/league.finance/issues/1147)) ([9b9b329](https://github.com/dachrisch/league.finance/commit/9b9b3292200fd3de7b0b18d11e56a689d4e24754))
+* **deps:** update dependency react-router-dom to v7.18.8 ([#1146](https://github.com/dachrisch/league.finance/issues/1146)) ([dc83890](https://github.com/dachrisch/league.finance/commit/dc838904d189c163dae694cf93b7ba9a5bd8d908))
+
 ## [0.13.17](https://github.com/dachrisch/league.finance/compare/v0.13.16...v0.13.17) (2026-12-16)
 
 
