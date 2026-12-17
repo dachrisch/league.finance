@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.21](https://github.com/dachrisch/league.finance/compare/v0.13.20...v0.13.21) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update dependency google-auth-library to v11.4.1 ([#1134](https://github.com/dachrisch/league.finance/issues/1134)) ([cf3c905](https://github.com/dachrisch/league.finance/commit/cf3c905b1c447c09306b9923a4f41b99bf3ae4a1))
+* **deps:** update dependency react-router-dom to v7.18.8 ([#1150](https://github.com/dachrisch/league.finance/issues/1150)) ([71b49b1](https://github.com/dachrisch/league.finance/commit/71b49b1ea33328e76169aac9223fd9574e0891d2))
+* **deps:** update dependency vite to v8.4.4 ([#1141](https://github.com/dachrisch/league.finance/issues/1141)) ([33df5e8](https://github.com/dachrisch/league.finance/commit/33df5e80e333f232fe86206938ffdbd326e2d09d))
+
 ## [0.13.20](https://github.com/dachrisch/league.finance/compare/v0.13.19...v0.13.20) (2026-12-17)
 
 
