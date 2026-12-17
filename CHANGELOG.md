@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.20](https://github.com/dachrisch/league.finance/compare/v0.13.19...v0.13.20) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @tanstack/react-query to v5.108.8 ([#1152](https://github.com/dachrisch/league.finance/issues/1152)) ([5778f31](https://github.com/dachrisch/league.finance/commit/5778f3134259de9add30a9175e547246c0080c97))
+* **deps:** update trpc monorepo to v11.36.17 ([#1153](https://github.com/dachrisch/league.finance/issues/1153)) ([de76060](https://github.com/dachrisch/league.finance/commit/de7606061165f66e081e9b9092e2bcc09abc65f3))
+
 ## [0.13.19](https://github.com/dachrisch/league.finance/compare/v0.13.18...v0.13.19) (2026-12-17)
 
 
