@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.22](https://github.com/dachrisch/league.finance/compare/v0.13.21...v0.13.22) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @playwright/test to v1.66.1 ([#1158](https://github.com/dachrisch/league.finance/issues/1158)) ([40d0326](https://github.com/dachrisch/league.finance/commit/40d032684c355664827dc1a5689df6cf553b7e49))
+* **deps:** update dependency typescript to v7.1.2 ([#1159](https://github.com/dachrisch/league.finance/issues/1159)) ([26ae3fc](https://github.com/dachrisch/league.finance/commit/26ae3fcd737273413842dd76ebe9bd277c6b1c22))
+
 ## [0.13.21](https://github.com/dachrisch/league.finance/compare/v0.13.20...v0.13.21) (2026-12-17)
 
 
