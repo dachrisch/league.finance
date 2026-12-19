@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.25](https://github.com/dachrisch/league.finance/compare/v0.13.24...v0.13.25) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update dependency mongodb-memory-server to v12.1.0 ([#1167](https://github.com/dachrisch/league.finance/issues/1167)) ([15c9698](https://github.com/dachrisch/league.finance/commit/15c96981c2124a2d596f235c2ffcaf831182bff6))
+* **deps:** update dependency react-hook-form to v7.94.0 ([#1168](https://github.com/dachrisch/league.finance/issues/1168)) ([f4f1650](https://github.com/dachrisch/league.finance/commit/f4f1650cd8c964c3abe3f75d9e3299fb2f4dbf0d))
+
 ## [0.13.24](https://github.com/dachrisch/league.finance/compare/v0.13.23...v0.13.24) (2026-12-19)
 
 
