@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.29](https://github.com/dachrisch/league.finance/compare/v0.13.28...v0.13.29) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** lock file maintenance ([#1177](https://github.com/dachrisch/league.finance/issues/1177)) ([a879bab](https://github.com/dachrisch/league.finance/commit/a879babbf6e1f2e55552b489abe4919afdb92abf))
+
 ## [0.13.28](https://github.com/dachrisch/league.finance/compare/v0.13.27...v0.13.28) (2026-12-20)
 
 
