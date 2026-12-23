@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.35](https://github.com/dachrisch/league.finance/compare/v0.13.34...v0.13.35) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @vitejs/plugin-react to v6.4.0 ([#1190](https://github.com/dachrisch/league.finance/issues/1190)) ([04c443a](https://github.com/dachrisch/league.finance/commit/04c443a503266f1c44364084e8b0cf7baf28c990))
+
 ## [0.13.34](https://github.com/dachrisch/league.finance/compare/v0.13.33...v0.13.34) (2026-12-23)
 
 
