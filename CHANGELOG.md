@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.34](https://github.com/dachrisch/league.finance/compare/v0.13.33...v0.13.34) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @hookform/resolvers to v7.0.26 ([#1187](https://github.com/dachrisch/league.finance/issues/1187)) ([970fb2c](https://github.com/dachrisch/league.finance/commit/970fb2c19fad32df4f3ea0fb4d1761c3684c8f2b))
+* **deps:** update dependency nodemailer to v10.6.11 ([#1188](https://github.com/dachrisch/league.finance/issues/1188)) ([1d33211](https://github.com/dachrisch/league.finance/commit/1d33211c7219e95763e070932907a9ab1d4e1a9d))
+
 ## [0.13.33](https://github.com/dachrisch/league.finance/compare/v0.13.32...v0.13.33) (2026-12-21)
 
 
