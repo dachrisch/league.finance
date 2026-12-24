@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.38](https://github.com/dachrisch/league.finance/compare/v0.13.37...v0.13.38) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @trpc/react-query to v11.37.2 ([#1182](https://github.com/dachrisch/league.finance/issues/1182)) ([345338d](https://github.com/dachrisch/league.finance/commit/345338da4e6415e23ebe4ef7a1b9c3f5863147ba))
+* **deps:** update dependency nodemailer to v11 ([#1191](https://github.com/dachrisch/league.finance/issues/1191)) ([740e926](https://github.com/dachrisch/league.finance/commit/740e9261c6033b4226a54ee8e7b5c2038fa39455))
+
 ## [0.13.37](https://github.com/dachrisch/league.finance/compare/v0.13.36...v0.13.37) (2026-12-24)
 
 
