@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.37](https://github.com/dachrisch/league.finance/compare/v0.13.36...v0.13.37) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update dependency vite to v8.4.6 ([#1195](https://github.com/dachrisch/league.finance/issues/1195)) ([35e150a](https://github.com/dachrisch/league.finance/commit/35e150afac1162bce8426d65123c1917899e42ad))
+
 ## [0.13.36](https://github.com/dachrisch/league.finance/compare/v0.13.35...v0.13.36) (2026-12-24)
 
 
