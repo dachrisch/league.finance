@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.40](https://github.com/dachrisch/league.finance/compare/v0.13.39...v0.13.40) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update dependency nodemailer to v11.2.0 ([#1200](https://github.com/dachrisch/league.finance/issues/1200)) ([177d152](https://github.com/dachrisch/league.finance/commit/177d152bda09ccdcce839843a79cf950e077057d))
+
 ## [0.13.39](https://github.com/dachrisch/league.finance/compare/v0.13.38...v0.13.39) (2026-12-25)
 
 
