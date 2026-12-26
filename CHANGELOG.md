@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.41](https://github.com/dachrisch/league.finance/compare/v0.13.40...v0.13.41) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @tanstack/react-query to v5.108.10 ([#1202](https://github.com/dachrisch/league.finance/issues/1202)) ([73d9536](https://github.com/dachrisch/league.finance/commit/73d9536434b0093c03eeadbaf84a8b9d59fc74c9))
+* **deps:** update dependency nodemailer to v11.3.0 ([#1203](https://github.com/dachrisch/league.finance/issues/1203)) ([eff870d](https://github.com/dachrisch/league.finance/commit/eff870dfd3b4defc232025459805dc146981f528))
+
 ## [0.13.40](https://github.com/dachrisch/league.finance/compare/v0.13.39...v0.13.40) (2026-12-25)
 
 
