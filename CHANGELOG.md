@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.44](https://github.com/dachrisch/league.finance/compare/v0.13.43...v0.13.44) (2026-12-27)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @tanstack/react-query to v5.109.0 ([#1205](https://github.com/dachrisch/league.finance/issues/1205)) ([e81bacb](https://github.com/dachrisch/league.finance/commit/e81bacb96b9da87d3e16f16c234051a4b22c0e92))
+
 ## [0.13.43](https://github.com/dachrisch/league.finance/compare/v0.13.42...v0.13.43) (2026-12-27)
 
 
