@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.47](https://github.com/dachrisch/league.finance/compare/v0.13.46...v0.13.47) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** update dependency oxlint to v1.100.0 ([#1217](https://github.com/dachrisch/league.finance/issues/1217)) ([5d63acc](https://github.com/dachrisch/league.finance/commit/5d63acc541be844408be33ac7350209c5ed6d99a))
+
 ## [0.13.46](https://github.com/dachrisch/league.finance/compare/v0.13.45...v0.13.46) (2026-12-28)
 
 
