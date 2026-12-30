@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.51](https://github.com/dachrisch/league.finance/compare/v0.13.50...v0.13.51) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency mongoose to v9.14.1 ([#1226](https://github.com/dachrisch/league.finance/issues/1226)) ([d285cc3](https://github.com/dachrisch/league.finance/commit/d285cc3438572ab1e77cfbd829e47983c2199fd2))
+
 ## [0.13.50](https://github.com/dachrisch/league.finance/compare/v0.13.49...v0.13.50) (2026-12-29)
 
 
