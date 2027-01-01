@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.55](https://github.com/dachrisch/league.finance/compare/v0.13.54...v0.13.55) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update dependency react-hook-form to v7.95.0 ([#1234](https://github.com/dachrisch/league.finance/issues/1234)) ([5544405](https://github.com/dachrisch/league.finance/commit/55444055bbdae5ff402c55ae7d36344afedcce6d))
+
 ## [0.13.54](https://github.com/dachrisch/league.finance/compare/v0.13.53...v0.13.54) (2026-12-31)
 
 
