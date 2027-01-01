@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.13.56](https://github.com/dachrisch/league.finance/compare/v0.13.55...v0.13.56) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update dependency pdfkit to ^0.22.0 ([#1236](https://github.com/dachrisch/league.finance/issues/1236)) ([2ad8ee8](https://github.com/dachrisch/league.finance/commit/2ad8ee885b64a77afe1f191e950c4e14787a6fe8))
+
 ## [0.13.55](https://github.com/dachrisch/league.finance/compare/v0.13.54...v0.13.55) (2027-01-01)
 
 
